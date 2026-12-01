@@ -1,0 +1,5 @@
+notebook
+numpy
+matplotlib
+# Legacy pyPLUTO (with pp.pload) must be installed separately from the original PLUTO distribution.
+# Modern py-pluto uses a different loading API. Original simulation data are not included.
